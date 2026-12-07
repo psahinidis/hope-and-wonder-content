@@ -1,0 +1,68 @@
+[
+  {
+    "source": "nasa",
+    "sourceName": "NASA",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution",
+    "link": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+    "date": "2026-11-23",
+    "summary": "NASA’s James Webb Space Telescope has painted a vibrant tapestry of the legendary supernova remnant Cassiopeia A (Cas A). Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and will eventually seed a new generation of stars and planets. This high-resolution, mid-infrared observation from Webb […]"
+  },
+  {
+    "source": "nasa",
+    "sourceName": "NASA",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "NASA’s Chandra Finds Source of Star’s Mysterious Outbursts",
+    "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-finds-source-of-stars-mysterious-outbursts/",
+    "date": "2026-11-09",
+    "summary": "Using NASA’s Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star. A new study, published Monday in the latest issue of The Astrophysical Journal, details the discovery of a previously hidden companion object that keeps pulling material away from the massive star every 113 days as they orbit […]"
+  },
+  {
+    "source": "nasa",
+    "sourceName": "NASA",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "NASA’s Hubble Uncovers Case of Missing Oxygen in Nearby Dwarf Galaxies",
+    "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-uncovers-case-of-missing-oxygen-in-nearby-dwarf-galaxies/",
+    "date": "2026-11-02",
+    "summary": "NASA’s Hubble studied 37 nearby dwarf galaxies and found that much of the oxygen they expected to see is missing."
+  },
+  {
+    "source": "esawebb",
+    "sourceName": "ESA/Webb",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Science Release: Webb shows how supernova dust chronicles star evolution",
+    "link": "https://esawebb.org/news/weic2624/",
+    "date": "2026-11-23",
+    "summary": "The NASA/ESA/CSA James Webb Space Telescope captured the mid-infrared light of Cassiopeia A (Cas A), one of the most well-studied supernova remnants, to characterise its dust. Astronomers used Webb’s detailed observations to gain new insights into shell mergers, a process that is theorised to occur mere hours before a star’s supernova explosion, revealing new details about the structure of Cas A’s"
+  },
+  {
+    "source": "noirlab",
+    "sourceName": "NOIRLab",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Photo Release: Dark Energy Camera Captures the Betta Fish Nebula Swimming Through Space",
+    "link": "http://noirlab.edu/public/news/noirlab2629/",
+    "date": "2026-11-23",
+    "summary": "Wispy blue ribbons of stellar matter float deep in the cosmos, appearing like the waving tails of betta fish. This stunning snapshot features the best, most detailed view of supernova remnant SNR G295.5+09.7 to date. It was captured by the U.S. Department of Energy-fabricated Dark Energy Camera, mounted on the U.S. National Science Foundation Víctor M. Blanco 4-meter Telescope at Cerro Tololo Inte"
+  },
+  {
+    "source": "noirlab",
+    "sourceName": "NOIRLab",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Photo Release: NSF NOIRLab-operated Facilities Capture Brightening Nearby Supernova",
+    "link": "http://noirlab.edu/public/news/noirlab2628/",
+    "date": "2026-11-12",
+    "summary": "Newly discovered supernova SN 2026ahvu in the nearby spiral galaxy NGC 1433 bedazzles new images from the Dark Energy Camera and the International Gemini Observatory. Caught early and still approaching its expected maximum brightness, SN 2026ahvu gives astronomers a valuable opportunity to study a stellar explosion as it unfolds. NSF NOIRLab is coordinating observations across the facilities it op"
+  }
+]

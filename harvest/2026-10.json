@@ -1,0 +1,79 @@
+[
+  {
+    "source": "nasa",
+    "sourceName": "NASA",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Ghostly Cat’s Head Nebula Lurks Within Sight of NASA’s Hubble, Webb",
+    "link": "https://science.nasa.gov/missions/hubble/ghostly-cats-head-nebula-lurks-within-sight-of-nasas-hubble-webb/",
+    "date": "2026-10-29",
+    "summary": "Like a spectral form rising out of a cold mist, NASA’s Hubble and James Webb Space Telescopes have captured a hauntingly dynamic star-forming scene. It lies within the vast Carina Nebula, a diffuse star-forming region located about 7,500 light-years away from Earth. The small, select area both telescopes observed is nicknamed the Cat’s Head Nebula […]"
+  },
+  {
+    "source": "esawebb",
+    "sourceName": "ESA/Webb",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Science Release: Webb measures distance to farthest fast radio burst, suggesting origin",
+    "link": "https://esawebb.org/news/weic2621/",
+    "date": "2026-10-08",
+    "summary": "First discovered in 2007, fast radio bursts are enigmatic, millisecond-long flashes of radio emission from the distant Universe. Their origin remains uncertain, particularly since most are seen once and never again. Astronomers using the NASA/ESA/CSA James Webb Space Telescope have pinpointed the host galaxy of the most distant fast radio burst (FRB) seen to date. Their finding has implications fo"
+  },
+  {
+    "source": "esawebb",
+    "sourceName": "ESA/Webb",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Photo Release: Webb captures commotion from nebula’s stellar jets",
+    "link": "https://esawebb.org/news/weic2620/",
+    "date": "2026-10-06",
+    "summary": "A technicolor dreamscape is revealed in this new image from the NASA/ESA/CSA James Webb Space Telescope. It portrays a stellar nursery known as NGC 7129, a nebula that holds numerous protostars and stars within its fields of gas and dust. Webb captured infrared light, which pierces through the dense matter that scatters or absorbs other types of light. This region, rife with stellar objects in dif"
+  },
+  {
+    "source": "esahubble",
+    "sourceName": "ESA/Hubble",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Science Release: Suspected second-generation planet solves Hubble cold case",
+    "link": "https://esahubble.org/news/heic2613/",
+    "date": "2026-10-05",
+    "summary": "For more than a quarter century, unidentified chemical signatures from a white dwarf star have laid dormant in the archive of the NASA/ESA Hubble Space Telescope, until diligent sleuthing by a young astronomer revealed something extraordinary: high amounts of the element niobium, and other unusual chemical abundances, indicating a potential second-generation planet orbiting the white dwarf. While "
+  },
+  {
+    "source": "noirlab",
+    "sourceName": "NOIRLab",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Science Release: NSF–DOE Vera C. Rubin Observatory Reveals Its First Dwarf Planet Candidate in Our Solar System",
+    "link": "http://noirlab.edu/public/news/noirlab2626/",
+    "date": "2026-10-27",
+    "summary": "In the outer reaches of our Solar System, beyond the orbit of Pluto, NSF–DOE Vera C. Rubin Observatory has spotted 2026 ED138 — a large, bright trans-Neptunian object that scientists have identified as a dwarf planet candidate. The observations were announced today by the International Astronomical Union Minor Planet Center (MPC). If confirmed, ED138 would be among the largest dwarf planets ever d"
+  },
+  {
+    "source": "noirlab",
+    "sourceName": "NOIRLab",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Photo Release: Seagull Nebula Through the Eyes of NSF–DOE Vera C. Rubin Observatory Commissioning Camera",
+    "link": "http://noirlab.edu/public/news/noirlab2625/",
+    "date": "2026-10-22",
+    "summary": "Two years ago this month, NSF–DOE Vera C. Rubin Observatory’s engineering test camera, named the LSST Commissioning Camera (ComCam), began capturing images of the sky to prepare for the revolutionary Legacy Survey of Space and Time, which began earlier this year. This image featuring the head of the Seagull Nebula was one of many ComCam images that led to the success of Rubin First Look and helped"
+  },
+  {
+    "source": "noirlab",
+    "sourceName": "NOIRLab",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Photo Release: Gemini North Reveals Pearl-Like Knots in the Remnant of a Supernova Witnessed in the Year 1181",
+    "link": "http://noirlab.edu/public/news/noirlab2624/",
+    "date": "2026-10-06",
+    "summary": "The Gemini North telescope located on Maunakea in Hawai‘i has revealed the most detailed view yet of Pa 30, the likely remnant of the historic supernova seen in the year 1181. The new observations reveal that its famous “firework” filaments are not smooth streaks, but chains of tiny knots."
+  }
+]

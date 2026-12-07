@@ -1,0 +1,35 @@
+[
+  {
+    "source": "esawebb",
+    "sourceName": "ESA/Webb",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Photo Release: Webb uncovers unusual galaxy shaped by cosmic collision",
+    "link": "https://esawebb.org/news/weic2615/",
+    "date": "2026-07-06",
+    "summary": "In new images from the NASA/ESA/CSA James Webb Space Telescope to celebrate its fourth science anniversary, a familiar galaxy transforms into something far richer, and far more complex, than ever seen before. Webb’s unprecedented sensitivity across near- and mid-infrared wavelengths cuts through the thick lanes of dust that obscure Centaurus A’s centre in visible light, showing a densely packed ta"
+  },
+  {
+    "source": "esahubble",
+    "sourceName": "ESA/Hubble",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Science Release: Hubble discovers first of star cluster’s missing black holes",
+    "link": "https://esahubble.org/news/heic2610/",
+    "date": "2026-07-13",
+    "summary": "The massive globular star cluster Omega Centauri has puzzled astronomers for decades. It should be filled with black holes left behind by exploding stars, yet evidence for them is scarce. Now, astronomers using archival data from the NASA/ESA Hubble Space Telescope and supportive observations from the NASA/ESA/CSA James Webb Space Telescope have finally located their first stellar-mass black hole "
+  },
+  {
+    "source": "eso",
+    "sourceName": "ESO",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "New ‘exomoon’ detection challenges cosmic labels",
+    "link": "https://www.eso.org/public/news/eso2610/",
+    "date": "2026-07-22",
+    "summary": "Observations made with the European Southern Observatory’s Very Large Telescope (ESO’s VLT) have revealed evidence for a moon-like object in the CD-35 2722 system. Unlike moons in our Solar System, the newly found object does not orbit a planet, raising questions about what to name it. Instead, it circles a brown dwarf, an object larger than a planet, that orbits the CD-35 2722 star. If confirmed,"
+  }
+]

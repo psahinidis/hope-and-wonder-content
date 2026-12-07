@@ -1,0 +1,24 @@
+[
+  {
+    "source": "esahubble",
+    "sourceName": "ESA/Hubble",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Science Release: Hubble tracks new decagon encircling Saturn’s south pole",
+    "link": "https://esahubble.org/news/heic2612/",
+    "date": "2026-09-02",
+    "summary": "Recent observations with the NASA/ESA Hubble Space Telescope have revealed a giant, evolving 10-sided atmospheric wave encircling Saturn’s south pole. This discovery marks the first time a large regular-sided jet pattern has been observed in the planet’s southern hemisphere. The feature appears remarkably similar to Saturn’s famous hexagon at its northern pole, but is also distinctly different, su"
+  },
+  {
+    "source": "noirlab",
+    "sourceName": "NOIRLab",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Photo Release: Hawai‘i Students Name Image of Glittering Galaxy Pair Nā ʻUhane Māhoe Huki Pū i ke Ola",
+    "link": "http://noirlab.edu/public/news/noirlab2621/",
+    "date": "2026-09-01",
+    "summary": "Nā ʻUhane Māhoe Huki Pū i ke Ola is the Hawaiian name given to this image of NGC 7253 — a pair of spiral galaxies caught in each other’s gravity. Captured by the Gemini North telescope on Maunakea in Hawai‘i, this image created a spectacular symbolic display for this year’s interns participating in Project Hōkūlani."
+  }
+]
