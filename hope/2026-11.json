@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "month": "2026-11",
+  "version": 1,
+  "publishedAt": "2026-12-06",
+  "items": [
+    {
+      "id": "2026-11-27d18c82",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Dark Energy Camera Captures the Betta Fish Nebula Swimming Through Space",
+      "summary": "Wispy blue ribbons of stellar matter float deep in the cosmos, appearing like the waving tails of betta fish. This stunning snapshot features the best, most detailed view of supernova remnant SNR G295.5+09.7 to date.",
+      "preliminary": false,
+      "eventDate": "2026-11-23",
+      "source": {
+        "name": "NOIRLab",
+        "url": "https://noirlab.edu/public/news/noirlab2629/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "NOIRLab"
+    },
+    {
+      "id": "2026-11-eee6be0c",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Webb shows how supernova dust chronicles star evolution",
+      "summary": "The NASA/ESA/CSA James Webb Space Telescope captured the mid-infrared light of Cassiopeia A (Cas A), one of the most well-studied supernova remnants, to characterise its dust.",
+      "preliminary": false,
+      "eventDate": "2026-11-23",
+      "source": {
+        "name": "ESA/Webb",
+        "url": "https://esawebb.org/news/weic2624/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Webb"
+    },
+    {
+      "id": "2026-11-6cc0d822",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s Hubble Uncovers Case of Missing Oxygen in Nearby Dwarf Galaxies",
+      "summary": "NASA’s Hubble studied 37 nearby dwarf galaxies and found that much of the oxygen they expected to see is missing.",
+      "preliminary": false,
+      "eventDate": "2026-11-02",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-uncovers-case-of-missing-oxygen-in-nearby-dwarf-galaxies/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-11-d544226b",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s Chandra Finds Source of Star’s Mysterious Outbursts",
+      "summary": "Using NASA’s Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star.",
+      "preliminary": false,
+      "eventDate": "2026-11-09",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-finds-source-of-stars-mysterious-outbursts/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    }
+  ],
+  "revisions": [],
+  "publishedBy": "auto"
+}

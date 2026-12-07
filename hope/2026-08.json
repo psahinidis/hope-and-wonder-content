@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "month": "2026-08",
+  "version": 1,
+  "publishedAt": "2026-12-06",
+  "items": [
+    {
+      "id": "2026-08-3b87896a",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Starstruck: NASA Research Shows How Sun’s Ancient History Shaped Earth",
+      "summary": "At the center of our solar system, the Sun influences every planet that orbits it. In two recent NASA-funded studies, scientists uncovered how ancient events in the Sun’s history may have helped create Earth’s unique climate and driven previously unexplained climatic shifts.",
+      "preliminary": true,
+      "eventDate": "2026-08-24",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/starstruck-nasa-research-shows-how-suns-ancient-history-shaped-earth/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-08-4be1e40a",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Webb reveals dust and water surviving in the extreme environment around the Milky Way’s central black hole",
+      "summary": "Using the NASA/ESA/CSA James Webb Space Telescope, an international team of astronomers have discovered that dust and water can form and survive surprisingly close to the supermassive black hole at the centre of our Milky Way galaxy.",
+      "preliminary": false,
+      "eventDate": "2026-08-11",
+      "source": {
+        "name": "ESA/Webb",
+        "url": "https://esawebb.org/news/weic2617/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Webb"
+    },
+    {
+      "id": "2026-08-c11f0c99",
+      "status": "published",
+      "category": "wonder",
+      "headline": "NASA’s LRO Images Falcon 9 Crater on Moon, Learns New Details",
+      "summary": "Between Aug. 11 and 12, NASA’s Lunar Reconnaissance Orbiter (LRO) captured a series of images of a new crater on the Moon. The crater formed on Aug. 5, when a SpaceX Falcon 9 upper stage impacted the surface following its January 2025 launch of the Firefly Blue Ghost 1 mission.",
+      "preliminary": false,
+      "eventDate": "2026-08-18",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/moon/nasas-lro-images-falcon-9-crater-on-moon-learns-new-details/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    }
+  ],
+  "revisions": [],
+  "publishedBy": "auto"
+}

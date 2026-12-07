@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "month": "2026-03",
+  "version": 1,
+  "publishedAt": "2026-12-06",
+  "items": [
+    {
+      "id": "2026-03-181c550a",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s Hubble Detects First-Ever Spin Reversal of Tiny Comet",
+      "summary": "Astronomers using NASA’s Hubble Space Telescope have found evidence that the spinning of a small comet slowed and then reversed its direction of rotation, offering a dramatic example of how volatile activity can affect the spin and physical evolution of small bodies in the solar system.",
+      "preliminary": false,
+      "eventDate": "2026-03-26",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-detects-first-ever-spin-reversal-of-tiny-comet/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-03-f6dd7903",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Extremely Rare Second-Generation Star Discovered Inside Ancient Relic Dwarf Galaxy",
+      "summary": "Discovered in the Pictor II dwarf galaxy, star PicII-503 has an extreme deficiency in iron — less than 1/40,000th of the Sun. This signature makes it the clearest example of a star within a primordial system that preserves the chemical enrichment of the Universe’s first stars.",
+      "preliminary": false,
+      "eventDate": "2026-03-16",
+      "source": {
+        "name": "NOIRLab",
+        "url": "https://noirlab.edu/public/news/noirlab2607/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "NOIRLab"
+    },
+    {
+      "id": "2026-03-d55b276c",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Two Observatories, One Cosmic Eye: Hubble and Euclid View Cat’s Eye Nebula",
+      "summary": "This new NASA/ESA Hubble Space Telescope image features one of the most visually intricate remnants of a dying star: the Cat’s Eye Nebula, also known as NGC 6543.",
+      "preliminary": false,
+      "eventDate": "2026-03-03",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/two-observatories-one-cosmic-eye-hubble-and-euclid-view-cats-eye-nebula/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-03-87a307bf",
+      "status": "published",
+      "category": "discovery",
+      "headline": "A Solar System in the making? Two planets spotted forming in disc around young star",
+      "summary": "Astronomers have observed two planets forming in the disc around a young star named WISPIT 2. Having previously detected one planet, the team have now employed European Southern Observatory (ESO) telescopes to confirm the presence of another.",
+      "preliminary": false,
+      "eventDate": "2026-03-24",
+      "source": {
+        "name": "ESO",
+        "url": "https://www.eso.org/public/news/eso2604/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESO"
+    }
+  ],
+  "revisions": [],
+  "publishedBy": "auto"
+}

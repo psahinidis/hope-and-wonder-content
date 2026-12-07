@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "month": "2026-06",
+  "version": 1,
+  "publishedAt": "2026-12-06",
+  "items": [
+    {
+      "id": "2026-06-30d02a9d",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s Fermi Mission Uncovers Possible Sibling Supernova Remnants",
+      "summary": "A new study of two supernova remnants, the debris left behind after stars explode, suggests the explosions came from stellar siblings that once orbited each other.",
+      "preliminary": true,
+      "eventDate": "2026-06-17",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/fermi/nasas-fermi-sibling-supernova-remnants/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-06-85cc15fb",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s TESS Mission Reveals the “Puffiest” Planets Ever Found",
+      "summary": "NASA has revealed two new “super-puff” planets, giant worlds so light that their density is comparable to cotton candy. Scientists calculate that these Jupiter-sized planets are the “puffiest” worlds ever found.",
+      "preliminary": false,
+      "eventDate": "2026-06-25",
+      "source": {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/missions/tess/nasas-tess-mission-reveals-the-puffiest-planets-ever-found/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA Science"
+    },
+    {
+      "id": "2026-06-11eae9e1",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA Webb Finds Strongest Evidence Yet for ‘Black Hole Stars’",
+      "summary": "The complex puzzle known as little red dots has become more complete since their initial discovery by NASA’s James Webb Space Telescope in 2022.",
+      "preliminary": false,
+      "eventDate": "2026-06-10",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/webb/nasa-webb-finds-strongest-evidence-yet-for-black-hole-stars/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-06-2262ff46",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s Lucy Reveals Wobbling, Peanut-Shaped Asteroid",
+      "summary": "Even small asteroids lead complex lives. During its flyby of the asteroid Donaldjohanson last year, NASA’s Lucy spacecraft revealed the asteroid to be a wobbly, peanut-shaped body that has undergone a lot of activity in its relatively short history.",
+      "preliminary": false,
+      "eventDate": "2026-06-18",
+      "source": {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/missions/nasas-lucy-reveals-wobbling-peanut-shaped-asteroid/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA Science"
+    },
+    {
+      "id": "2026-06-198f8076",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s Webb Finds Clues to Ancient, Distant Origin of Comet 3I/ATLAS",
+      "summary": "As interstellar comet 3I/ATLAS began moving away from the Sun in December 2025, astronomers took the opportunity to turn NASA’s powerful James Webb Space Telescope in its direction and capture detailed measurements of its chemical components.",
+      "preliminary": false,
+      "eventDate": "2026-06-22",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/webb/nasas-webb-finds-clues-to-ancient-distant-origin-of-comet-3i-atlas/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    }
+  ],
+  "revisions": [],
+  "publishedBy": "auto"
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "month": "2026-05",
+  "version": 1,
+  "publishedAt": "2026-12-06",
+  "items": [
+    {
+      "id": "2026-05-90f28c32",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s Webb Reveals Black Hole That Formed Before Its Galaxy",
+      "summary": "Which comes first, the galaxy or the black hole?",
+      "preliminary": false,
+      "eventDate": "2026-05-27",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/webb/nasas-webb-reveals-black-hole-that-formed-before-its-galaxy/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-05-9b5fd69b",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s MAVEN Makes 1st Discovery of Atmospheric Effect at Mars",
+      "summary": "In December 2023, scientists looking at Mars data stumbled across something completely unexpected — observations of an atmospheric effect never before seen in the Red Planet’s atmosphere.",
+      "preliminary": false,
+      "eventDate": "2026-05-18",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/maven/nasas-maven-makes-1st-discovery-of-atmospheric-effect-at-mars/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-05-369d9271",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Hubble Captures Galaxy Cluster",
+      "summary": "Look closely at this image from NASA’s Hubble Space Telescope and you’ll see galaxies of various shapes and sizes clustered together toward the center-left of the image.",
+      "preliminary": false,
+      "eventDate": "2026-05-22",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-captures-galaxy-cluster/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-05-732cc9ff",
+      "status": "published",
+      "category": "wonder",
+      "headline": "For NASA’s TESS, Stellar Eclipses Shed Light on Possible New Worlds",
+      "summary": "A study of NASA’s TESS (Transiting Exoplanet Survey Satellite) data on stellar pairs undergoing mutual eclipses has uncovered more than two dozen candidate exoplanets, or worlds beyond our solar system.",
+      "preliminary": true,
+      "eventDate": "2026-05-04",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/tess/for-nasas-tess-stellar-eclipses-shed-light-on-possible-new-worlds/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    }
+  ],
+  "revisions": [],
+  "publishedBy": "auto"
+}

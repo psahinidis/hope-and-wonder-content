@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "month": "2026-07",
+  "version": 1,
+  "publishedAt": "2026-12-06",
+  "items": [
+    {
+      "id": "2026-07-fd5e4c61",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Hubble discovers first of star cluster’s missing black holes",
+      "summary": "The massive globular star cluster Omega Centauri has puzzled astronomers for decades. It should be filled with black holes left behind by exploding stars, yet evidence for them is scarce.",
+      "preliminary": true,
+      "eventDate": "2026-07-13",
+      "source": {
+        "name": "ESA/Hubble",
+        "url": "https://esahubble.org/news/heic2610/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Hubble"
+    },
+    {
+      "id": "2026-07-4c968b66",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s Hubble Shows Star Formation in Andromeda Galaxy Winding Down",
+      "summary": "NASA’s Hubble finds that star formation in the Andromeda galaxy has undergone a 500-million-year decline.",
+      "preliminary": false,
+      "eventDate": "2026-07-27",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-shows-star-formation-in-andromeda-galaxy-winding-down/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-07-8ae1a526",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s Webb Discovers Hidden Planet in Famous Star System",
+      "summary": "Astronomers using NASA’s James Webb Space Telescope have discovered a giant planet outside our solar system, called an exoplanet, hiding within one of the most intensely studied planetary systems in our Milky Way galaxy.",
+      "preliminary": false,
+      "eventDate": "2026-07-15",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/webb/nasas-webb-discovers-hidden-planet-in-famous-star-system/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-07-89e60386",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s Hubble Captures Crimson Cloud Sparkling with White, Blue Stars",
+      "summary": "Blue and white stars shine brightly against crimson gas in this image from NASA’s Hubble Space Telescope.",
+      "preliminary": false,
+      "eventDate": "2026-07-03",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-captures-crimson-cloud-sparkling-with-white-blue-stars/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-07-cfba97d5",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s Hubble Spots Star-Spangled Cosmic Scene",
+      "summary": "More than 500,000 stars blaze red, white, and blue in this NASA Hubble image of the globular cluster Messier 3 (M3).",
+      "preliminary": false,
+      "eventDate": "2026-07-03",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-spots-star-spangled-cosmic-scene/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    }
+  ],
+  "revisions": [],
+  "publishedBy": "auto"
+}

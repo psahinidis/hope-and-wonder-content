@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "month": "2026-04",
+  "version": 1,
+  "publishedAt": "2026-12-06",
+  "items": [
+    {
+      "id": "2026-04-1ba6ae2b",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Gemini South Confirms Long-Suspected Link Between the Composition of Exoplanets and Their Host Stars",
+      "summary": "Astronomers discovered that a giant planet, WASP-189b, echoes the composition of its host star, providing the first direct evidence of a foundational concept in astrobiology.",
+      "preliminary": false,
+      "eventDate": "2026-04-01",
+      "source": {
+        "name": "NOIRLab",
+        "url": "https://noirlab.edu/public/news/noirlab2609/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "NOIRLab"
+    },
+    {
+      "id": "2026-04-fcf903c5",
+      "status": "published",
+      "category": "wonder",
+      "headline": "Hubble dazzles with young stars in Trifid Nebula for 36th anniversary",
+      "summary": "The NASA/ESA Hubble Space Telescope looked at a scene it first captured in 1997 in honour of its 36th anniversary: a small portion of a star-forming region about 5000 light-years away in the constellation Sagittarius, known as the Trifid Nebula.",
+      "preliminary": false,
+      "eventDate": "2026-04-20",
+      "source": {
+        "name": "ESA/Hubble",
+        "url": "https://esahubble.org/news/heic2608/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Hubble"
+    },
+    {
+      "id": "2026-04-c386bb87",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA Finds Young Stars Dim in X-rays Surprisingly Quickly",
+      "summary": "Scientists have found that young stellar cousins of our Sun are calming down and dimming more quickly in their X-ray output than previously thought, according to a new study using NASA’s Chandra X-ray Observatory.",
+      "preliminary": false,
+      "eventDate": "2026-04-14",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/chandra/nasa-finds-young-stars-dim-in-x-rays-surprisingly-quickly/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    }
+  ],
+  "revisions": [],
+  "publishedBy": "auto"
+}

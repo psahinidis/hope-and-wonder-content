@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "month": "2026-10",
+  "version": 1,
+  "publishedAt": "2026-12-06",
+  "items": [
+    {
+      "id": "2026-10-44551d52",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NSF–DOE Vera C. Rubin Observatory Reveals Its First Dwarf Planet Candidate in Our Solar System",
+      "summary": "In the outer reaches of our Solar System, beyond the orbit of Pluto, NSF–DOE Vera C. Rubin Observatory has spotted 2026 ED138 — a large, bright trans-Neptunian object that scientists have identified as a dwarf planet candidate.",
+      "preliminary": true,
+      "eventDate": "2026-10-27",
+      "source": {
+        "name": "NOIRLab",
+        "url": "https://noirlab.edu/public/news/noirlab2626/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "NOIRLab"
+    },
+    {
+      "id": "2026-10-4aaea054",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Webb captures commotion from nebula’s stellar jets",
+      "summary": "A technicolor dreamscape is revealed in this new image from the NASA/ESA/CSA James Webb Space Telescope. It portrays a stellar nursery known as NGC 7129, a nebula that holds numerous protostars and stars within its fields of gas and dust.",
+      "preliminary": false,
+      "eventDate": "2026-10-06",
+      "source": {
+        "name": "ESA/Webb",
+        "url": "https://esawebb.org/news/weic2620/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Webb"
+    },
+    {
+      "id": "2026-10-9e261d64",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Suspected second-generation planet solves Hubble cold case",
+      "summary": "For more than a quarter century, unidentified chemical signatures from a white dwarf star have laid dormant in the archive of the NASA/ESA Hubble Space Telescope, until diligent sleuthing by a young astronomer revealed something extraordinary: high amounts of the element niobium, and other unusual…",
+      "preliminary": false,
+      "eventDate": "2026-10-05",
+      "source": {
+        "name": "ESA/Hubble",
+        "url": "https://esahubble.org/news/heic2613/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Hubble"
+    },
+    {
+      "id": "2026-10-10a3d85b",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Webb measures distance to farthest fast radio burst, suggesting origin",
+      "summary": "First discovered in 2007, fast radio bursts are enigmatic, millisecond-long flashes of radio emission from the distant Universe. Their origin remains uncertain, particularly since most are seen once and never again.",
+      "preliminary": true,
+      "eventDate": "2026-10-08",
+      "source": {
+        "name": "ESA/Webb",
+        "url": "https://esawebb.org/news/weic2621/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Webb"
+    },
+    {
+      "id": "2026-10-0044251a",
+      "status": "published",
+      "category": "wonder",
+      "headline": "Ghostly Cat’s Head Nebula Lurks Within Sight of NASA’s Hubble, Webb",
+      "summary": "Like a spectral form rising out of a cold mist, NASA’s Hubble and James Webb Space Telescopes have captured a hauntingly dynamic star-forming scene.",
+      "preliminary": false,
+      "eventDate": "2026-10-29",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/ghostly-cats-head-nebula-lurks-within-sight-of-nasas-hubble-webb/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    }
+  ],
+  "revisions": [],
+  "publishedBy": "auto"
+}

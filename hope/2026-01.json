@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "month": "2026-01",
+  "version": 1,
+  "publishedAt": "2026-12-06",
+  "items": [
+    {
+      "id": "2026-01-4dea5e83",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Hubble Observes Ghostly Cloud Alive with Star Formation",
+      "summary": "While this eerie NASA Hubble Space Telescope image may look ghostly, it’s actually full of new life. Lupus 3 is a star-forming cloud about 500 light-years away in the constellation Scorpius.",
+      "preliminary": true,
+      "eventDate": "2026-01-16",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-observes-ghostly-cloud-alive-with-star-formation/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-01-61dad3a0",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Intricacies of the Helix Nebula revealed by Webb",
+      "summary": "First spotted in the early 1800s, the Helix Nebula has become one of the most iconic planetary nebulas in the sky as it’s recognised for its striking, ring-like shape.",
+      "preliminary": false,
+      "eventDate": "2026-01-20",
+      "source": {
+        "name": "ESA/Webb",
+        "url": "https://esawebb.org/news/weic2601/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Webb"
+    },
+    {
+      "id": "2026-01-abf9e6a1",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA Webb Finds Young Sun-Like Star Forging, Spewing Common Crystals",
+      "summary": "Astronomers have long sought evidence to explain why comets at the outskirts of our own solar system contain crystalline silicates, since crystals require intense heat to form and these “dirty snowballs” spend most of their time in the ultracold Kuiper Belt and Oort Cloud.",
+      "preliminary": false,
+      "eventDate": "2026-01-21",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/webb/nasa-webb-finds-young-sun-like-star-forging-spewing-common-crystals/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-01-81e93da7",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Hubble Observes Stars Flaring to Life in Orion",
+      "summary": "Just-forming stars, called protostars, dazzle a cloudy landscape in the Orion Molecular Cloud complex (OMC).",
+      "preliminary": false,
+      "eventDate": "2026-01-14",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-observes-stars-flaring-to-life-in-orion/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-01-0f668d08",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA Webb Finds Early-Universe Analog’s Unexpected Talent for Making Dust",
+      "summary": "Using NASA’s James Webb Space Telescope, astronomers have spotted two rare kinds of dust in the dwarf galaxy Sextans A, one of the most chemically primitive galaxies near the Milky Way.",
+      "preliminary": false,
+      "eventDate": "2026-01-06",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/webb/nasa-webb-finds-early-universe-analogs-unexpected-talent-for-making-dust/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    }
+  ],
+  "revisions": [],
+  "publishedBy": "auto"
+}

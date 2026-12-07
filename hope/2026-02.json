@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "month": "2026-02",
+  "version": 1,
+  "publishedAt": "2026-12-06",
+  "items": [
+    {
+      "id": "2026-02-61e12272",
+      "status": "published",
+      "category": "discovery",
+      "headline": "NASA’s Hubble Captures Light Show Around Rapidly Dying Star",
+      "summary": "This stunning image from NASA’s Hubble Space Telescope reveals a dramatic interplay of light and shadow in the Egg Nebula, sculpted by freshly ejected stardust.",
+      "preliminary": false,
+      "eventDate": "2026-02-10",
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-captures-light-show-around-rapidly-dying-star/"
+      },
+      "licence": "Not subject to copyright (NASA media guidelines)",
+      "credit": "NASA"
+    },
+    {
+      "id": "2026-02-67b2e298",
+      "status": "published",
+      "category": "discovery",
+      "headline": "Hubble identifies one of darkest known galaxies",
+      "summary": "Most galaxies in the nearby Universe are quite luminous, but some are so faint they’re nearly invisible.",
+      "preliminary": false,
+      "eventDate": "2026-02-18",
+      "source": {
+        "name": "ESA/Hubble",
+        "url": "https://esahubble.org/news/heic2605/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Hubble"
+    }
+  ],
+  "revisions": [],
+  "publishedBy": "auto"
+}
