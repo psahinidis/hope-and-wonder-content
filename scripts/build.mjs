@@ -3,6 +3,7 @@
  *
  *   node scripts/hope/build.mjs                     collect live feeds, finalize ended months
  *   node scripts/hope/build.mjs --items a.json b.json   backfill from collected items (no live fetch)
+ *   node scripts/hope/build.mjs --pictures-only     only add missing pictures to ended months
  *   add --dry to write nothing; --now YYYY-MM-DD to pretend it is another day
  *
  * Output: public/hope/YYYY-MM.json (served with the site, kept in git as the archive) and
@@ -18,6 +19,7 @@ import crypto from 'node:crypto';
 import { parseFeed, get } from './feedParse.mjs';
 import { SOURCES } from './sources.mjs';
 import { ALLOW, run, screen, stripType } from './pipeline.mjs';
+import { POTM_FEED, parsePotmFeed, pictureForMonth } from './pictures.mjs';
 import { HOPE_SCHEMA, isPreliminary, normalizeHopeCollection, plainText } from '../lib/hopeSchema.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -161,9 +163,30 @@ async function checkWithdrawals() {
   }
 }
 
+/** Meanwhile: one picture for every ended month that has none yet (see pictures.mjs). */
+async function addPictures() {
+  const feed = await get(POTM_FEED);
+  const potm = feed.status === 200 ? parsePotmFeed(feed.text) : [];
+  if (feed.status !== 200) log(`  Picture of the Month feed: ${feed.status || feed.error}`);
+  const months = [];
+  for (let d = new Date(Date.UTC(2026, 0, 1)); d.toISOString().slice(0, 7) < THIS_MONTH; d.setUTCMonth(d.getUTCMonth() + 1)) months.push(d.toISOString().slice(0, 7));
+  const fetchPage = async (url) => { await sleep(250); return get(url, { timeout: 20000, ua: 'Mozilla/5.0 (compatible; InnerHelmHope/1.0)' }); };
+  for (const month of months) {
+    const file = path.join(PUBLIC_DIR, `${month}.json`);
+    const raw = readJson(file);
+    if (raw && !normalizeHopeCollection(raw, month)) { log(`  ${month}: file did not validate; not touched`); continue; }
+    const next = await pictureForMonth(month, raw, { potm, fetchPage, today: TODAY });
+    if (!next) continue;
+    if (!normalizeHopeCollection(next, month)?.items.some((item) => item.image)) throw new Error(`${month}: the picture failed the schema check`);
+    writeJson(file, next);
+    log(`  ${month}: added a picture (${next.items.find((item) => item.image).image.credit})`);
+  }
+}
+
 const monthsOf = (items) => [...new Set(items.map((i) => (i.date || '').slice(0, 7)).filter((m) => /^\d{4}-\d{2}$/.test(m)))].sort();
 
 async function main() {
+  if (args.includes('--pictures-only')) { log('Adding pictures'); await addPictures(); log('Done'); return; }
   const itemsFlag = args.indexOf('--items');
   let items;
   let backfill = false;
@@ -199,6 +222,7 @@ async function main() {
   log(`Finalizing ended months: ${targets.join(', ') || 'none'}`);
   for (const month of targets) await finalizeMonth(month, pools[month]);
   if (!backfill) { log('Checking published stories for removed pages'); await checkWithdrawals(); }
+  if (!backfill) { log('Adding pictures'); await addPictures(); }
   log('Done');
 }
 

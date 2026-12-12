@@ -1,9 +1,30 @@
 {
   "schema": 1,
   "month": "2026-09",
-  "version": 1,
+  "version": 2,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-09-picture",
+      "status": "published",
+      "category": "wonder",
+      "headline": "Galaxies in a cosmic house of mirrors",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-09-29",
+      "source": {
+        "name": "ESA/Webb",
+        "url": "https://esawebb.org/images/potm2609a/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Webb",
+      "image": {
+        "url": "https://cdn.esawebb.org/archives/images/screen/potm2609a.jpg",
+        "credit": "ESA/Webb, NASA & CSA, L. Furtak, S. Fujimoto",
+        "alt": "Galaxies in a cosmic house of mirrors",
+        "title": "Galaxies in a cosmic house of mirrors"
+      }
+    },
     {
       "id": "2026-09-2f2b381e",
       "status": "published",
@@ -50,6 +71,14 @@
       "credit": "ESA/Hubble"
     }
   ],
-  "revisions": [],
+  "revisions": [
+    {
+      "version": 2,
+      "at": "2026-12-12",
+      "itemId": "2026-09-picture",
+      "change": "Added the month’s picture",
+      "why": "Meanwhile shows one picture a month."
+    }
+  ],
   "publishedBy": "auto"
 }

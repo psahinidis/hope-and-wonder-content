@@ -1,9 +1,30 @@
 {
   "schema": 1,
   "month": "2026-07",
-  "version": 1,
+  "version": 2,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-07-picture",
+      "status": "published",
+      "category": "wonder",
+      "headline": "A cosmic construction project",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-07-03",
+      "source": {
+        "name": "ESA/Webb",
+        "url": "https://esawebb.org/images/potm2606a/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Webb",
+      "image": {
+        "url": "https://cdn.esawebb.org/archives/images/screen/potm2606a.jpg",
+        "credit": "ESA/Webb, NASA & CSA, S. Fujimoto",
+        "alt": "A cosmic construction project",
+        "title": "A cosmic construction project"
+      }
+    },
     {
       "id": "2026-07-fd5e4c61",
       "status": "published",
@@ -80,6 +101,14 @@
       "credit": "NASA"
     }
   ],
-  "revisions": [],
+  "revisions": [
+    {
+      "version": 2,
+      "at": "2026-12-12",
+      "itemId": "2026-07-picture",
+      "change": "Added the month’s picture",
+      "why": "Meanwhile shows one picture a month."
+    }
+  ],
   "publishedBy": "auto"
 }

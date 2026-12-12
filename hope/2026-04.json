@@ -1,9 +1,30 @@
 {
   "schema": 1,
   "month": "2026-04",
-  "version": 1,
+  "version": 2,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-04-picture",
+      "status": "published",
+      "category": "wonder",
+      "headline": "A pair of planet-forming discs",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-04-03",
+      "source": {
+        "name": "ESA/Webb",
+        "url": "https://esawebb.org/images/potm2603a/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Webb",
+      "image": {
+        "url": "https://cdn.esawebb.org/archives/images/screen/potm2603a.jpg",
+        "credit": "ESA/Webb, NASA & CSA, ESA/Hubble, ALMA (ESO/NAOJ/NRAO), G. Duchêne, M. Villenave",
+        "alt": "A pair of planet-forming discs",
+        "title": "A pair of planet-forming discs"
+      }
+    },
     {
       "id": "2026-04-1ba6ae2b",
       "status": "published",
@@ -50,6 +71,14 @@
       "credit": "NASA"
     }
   ],
-  "revisions": [],
+  "revisions": [
+    {
+      "version": 2,
+      "at": "2026-12-12",
+      "itemId": "2026-04-picture",
+      "change": "Added the month’s picture",
+      "why": "Meanwhile shows one picture a month."
+    }
+  ],
   "publishedBy": "auto"
 }

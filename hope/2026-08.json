@@ -1,9 +1,30 @@
 {
   "schema": 1,
   "month": "2026-08",
-  "version": 1,
+  "version": 2,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-08-picture",
+      "status": "published",
+      "category": "wonder",
+      "headline": "Striking star clusters and irregular clumps",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-08-27",
+      "source": {
+        "name": "ESA/Webb",
+        "url": "https://esawebb.org/images/potm2608a/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Webb",
+      "image": {
+        "url": "https://cdn.esawebb.org/archives/images/screen/potm2608a.jpg",
+        "credit": "ESA/Webb, NASA & CSA, A. Leroy",
+        "alt": "Striking star clusters and irregular clumps",
+        "title": "Striking star clusters and irregular clumps"
+      }
+    },
     {
       "id": "2026-08-3b87896a",
       "status": "published",
@@ -50,6 +71,14 @@
       "credit": "NASA"
     }
   ],
-  "revisions": [],
+  "revisions": [
+    {
+      "version": 2,
+      "at": "2026-12-12",
+      "itemId": "2026-08-picture",
+      "change": "Added the month’s picture",
+      "why": "Meanwhile shows one picture a month."
+    }
+  ],
   "publishedBy": "auto"
 }

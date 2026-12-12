@@ -1,9 +1,30 @@
 {
   "schema": 1,
   "month": "2026-02",
-  "version": 1,
+  "version": 2,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-02-picture",
+      "status": "published",
+      "category": "wonder",
+      "headline": "The stellar lifecycle in a nearby spiral",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-02-20",
+      "source": {
+        "name": "ESA/Webb",
+        "url": "https://esawebb.org/images/potm2602a/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Webb",
+      "image": {
+        "url": "https://cdn.esawebb.org/archives/images/screen/potm2602a.jpg",
+        "credit": "ESA/Webb, NASA & CSA, A. Leroy",
+        "alt": "The stellar lifecycle in a nearby spiral",
+        "title": "The stellar lifecycle in a nearby spiral"
+      }
+    },
     {
       "id": "2026-02-61e12272",
       "status": "published",
@@ -35,6 +56,14 @@
       "credit": "ESA/Hubble"
     }
   ],
-  "revisions": [],
+  "revisions": [
+    {
+      "version": 2,
+      "at": "2026-12-12",
+      "itemId": "2026-02-picture",
+      "change": "Added the month’s picture",
+      "why": "Meanwhile shows one picture a month."
+    }
+  ],
   "publishedBy": "auto"
 }

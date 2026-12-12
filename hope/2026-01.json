@@ -1,9 +1,30 @@
 {
   "schema": 1,
   "month": "2026-01",
-  "version": 1,
+  "version": 2,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-01-picture",
+      "status": "published",
+      "category": "wonder",
+      "headline": "A celebrity cluster in the spotlight",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-01-22",
+      "source": {
+        "name": "ESA/Webb",
+        "url": "https://esawebb.org/images/potm2601a/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Webb",
+      "image": {
+        "url": "https://cdn.esawebb.org/archives/images/screen/potm2601a.jpg",
+        "credit": "ESA/Webb, NASA & CSA, C. Willott (National Research Council Canada), R. Tripodi (INAF - Astronomical Observatory of Rome)",
+        "alt": "A celebrity cluster in the spotlight",
+        "title": "A celebrity cluster in the spotlight"
+      }
+    },
     {
       "id": "2026-01-4dea5e83",
       "status": "published",
@@ -80,6 +101,14 @@
       "credit": "NASA"
     }
   ],
-  "revisions": [],
+  "revisions": [
+    {
+      "version": 2,
+      "at": "2026-12-12",
+      "itemId": "2026-01-picture",
+      "change": "Added the month’s picture",
+      "why": "Meanwhile shows one picture a month."
+    }
+  ],
   "publishedBy": "auto"
 }

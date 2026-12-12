@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "month": "2026-11",
-  "version": 1,
+  "version": 2,
   "publishedAt": "2026-12-06",
   "items": [
     {
@@ -17,7 +17,13 @@
         "url": "https://noirlab.edu/public/news/noirlab2629/"
       },
       "licence": "CC BY 4.0",
-      "credit": "NOIRLab"
+      "credit": "NOIRLab",
+      "image": {
+        "url": "https://storage.noirlab.edu/media/archives/images/screen/noirlab2629a.jpg",
+        "credit": "CTIO/NOIRLab/DOE/NSF/AURA; Image Processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)",
+        "alt": "DECam captures Betta Fish Nebula",
+        "title": "DECam captures Betta Fish Nebula"
+      }
     },
     {
       "id": "2026-11-eee6be0c",
@@ -65,6 +71,14 @@
       "credit": "NASA"
     }
   ],
-  "revisions": [],
+  "revisions": [
+    {
+      "version": 2,
+      "at": "2026-12-12",
+      "itemId": "2026-11-27d18c82",
+      "change": "Added the month’s picture",
+      "why": "Meanwhile shows one picture a month."
+    }
+  ],
   "publishedBy": "auto"
 }

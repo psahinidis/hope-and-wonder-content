@@ -1,9 +1,30 @@
 {
   "schema": 1,
   "month": "2026-10",
-  "version": 1,
+  "version": 2,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-10-picture",
+      "status": "published",
+      "category": "wonder",
+      "headline": "Stars brewing in a nebulous cauldron",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-10-22",
+      "source": {
+        "name": "ESA/Webb",
+        "url": "https://esawebb.org/images/potm2610a/"
+      },
+      "licence": "CC BY 4.0",
+      "credit": "ESA/Webb",
+      "image": {
+        "url": "https://cdn.esawebb.org/archives/images/screen/potm2610a.jpg",
+        "credit": "ESA/Webb, NASA & CSA, E. Sabbi, M. Zamani (ESA/Webb); Acknowledgement: M. H. Özsaraç",
+        "alt": "Stars brewing in a nebulous cauldron",
+        "title": "Stars brewing in a nebulous cauldron"
+      }
+    },
     {
       "id": "2026-10-44551d52",
       "status": "published",
@@ -80,6 +101,14 @@
       "credit": "NASA"
     }
   ],
-  "revisions": [],
+  "revisions": [
+    {
+      "version": 2,
+      "at": "2026-12-12",
+      "itemId": "2026-10-picture",
+      "change": "Added the month’s picture",
+      "why": "Meanwhile shows one picture a month."
+    }
+  ],
   "publishedBy": "auto"
 }
