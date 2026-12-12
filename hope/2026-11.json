@@ -1,9 +1,53 @@
 {
   "schema": 1,
   "month": "2026-11",
-  "version": 2,
+  "version": 3,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-11-living",
+      "status": "published",
+      "category": "living",
+      "headline": "Orange-lined triggerfish",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-11-03",
+      "source": {
+        "name": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Pez_ballesta_ondulado_(Balistapus_undulatus),_mar_Rojo,_Egipto,_2023-04-15,_DD_45.jpg"
+      },
+      "licence": "CC BY-SA 4.0",
+      "credit": "Diego Delso, Wikimedia Commons",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pez_ballesta_ondulado_%28Balistapus_undulatus%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-15%2C_DD_45.jpg/1280px-Pez_ballesta_ondulado_%28Balistapus_undulatus%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-15%2C_DD_45.jpg",
+        "credit": "Diego Delso, Wikimedia Commons",
+        "alt": "Orange-lined triggerfish ( Balistapus undulatus ), Red Sea , Egypt. This demersal triggerfish has a maximum body size of about 30 centimetres (12 in) and is found across the Indo-western Pacific East Africa, Red Sea and Japan, typically in coral reefs ecosystems, coral lagoons, and external reef slo",
+        "title": "Orange-lined triggerfish"
+      },
+      "story": {
+        "text": "The orange-lined triggerfish has a wide Indo-Pacific range.",
+        "source": {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Orange-lined_triggerfish"
+        },
+        "licence": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-11-progress",
+      "status": "published",
+      "category": "progress",
+      "headline": "Almost three-quarters of the world regularly uses the Internet",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-11-24",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/data-insights/almost-three-quarters-of-the-world-regularly-uses-the-internet"
+      },
+      "licence": "CC BY",
+      "credit": "Our World in Data"
+    },
     {
       "id": "2026-11-27d18c82",
       "status": "published",
@@ -78,7 +122,22 @@
       "itemId": "2026-11-27d18c82",
       "change": "Added the month’s picture",
       "why": "Meanwhile shows one picture a month."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-11-living",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-11-progress",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
     }
   ],
-  "publishedBy": "auto"
+  "publishedBy": "auto",
+  "almanac": 1
 }

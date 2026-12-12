@@ -3,7 +3,7 @@
  *
  *   node scripts/hope/build.mjs                     collect live feeds, finalize ended months
  *   node scripts/hope/build.mjs --items a.json b.json   backfill from collected items (no live fetch)
- *   node scripts/hope/build.mjs --pictures-only     only add missing pictures to ended months
+ *   node scripts/hope/build.mjs --almanac-only      only add the almanac (picture, progress) to ended months
  *   add --dry to write nothing; --now YYYY-MM-DD to pretend it is another day
  *
  * Output: public/hope/YYYY-MM.json (served with the site, kept in git as the archive) and
@@ -20,6 +20,12 @@ import { parseFeed, get } from './feedParse.mjs';
 import { SOURCES } from './sources.mjs';
 import { ALLOW, run, screen, stripType } from './pipeline.mjs';
 import { POTM_FEED, parsePotmFeed, pictureForMonth } from './pictures.mjs';
+import { livingWorldForMonth } from './livingWorld.mjs';
+import { parseInsightFeed, parseSitemap, progressForMonth, progressTopic } from './progress.mjs';
+import { ALMANAC_VERSION, applyAlmanac } from './almanac.mjs';
+
+const INSIGHT_FEED = 'https://ourworldindata.org/atom-data-insights.xml';
+const INSIGHT_SITEMAP = 'https://ourworldindata.org/sitemap.xml';
 import { HOPE_SCHEMA, isPreliminary, normalizeHopeCollection, plainText } from '../lib/hopeSchema.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -163,30 +169,73 @@ async function checkWithdrawals() {
   }
 }
 
-/** Meanwhile: one picture for every ended month that has none yet (see pictures.mjs). */
-async function addPictures() {
-  const feed = await get(POTM_FEED);
-  const potm = feed.status === 200 ? parsePotmFeed(feed.text) : [];
-  if (feed.status !== 200) log(`  Picture of the Month feed: ${feed.status || feed.error}`);
+/**
+ * Meanwhile, the Almanac (see almanac.mjs): for every ended month not yet done, a picture from the
+ * living world (ESA/Webb's when none qualifies) and one piece of progress.
+ */
+async function addAlmanac() {
+  const ua = 'InnerHelmHope/1.0 (Hope & Wonder public content pipeline; contact via its repository)';
+  const fetchPage = async (url) => { await sleep(/wiki(media|pedia|data)\.org/.test(url) ? 900 : 250); return get(url, { timeout: 20000, ua }); };
+  const pageCache = new Map();
+  const cachedPage = (url) => { if (!pageCache.has(url)) pageCache.set(url, fetchPage(url)); return pageCache.get(url); };
+  // A source that is down or limiting us must not count as "nothing qualified": the month would be
+  // marked done and never retried. So: wait out rate limits, treat 404 as absent, and fail the month otherwise.
+  const getJson = async (url) => {
+    for (let attempt = 0; attempt < 4; attempt += 1) {
+      const res = await fetchPage(url);
+      if (res.status === 200) { try { return JSON.parse(res.text); } catch { throw new Error(`Not JSON: ${url}`); } }
+      if (res.status === 404) return null;
+      if (res.status !== 429 && res.status < 500 && res.status !== 0) throw new Error(`HTTP ${res.status}: ${url}`);
+      await sleep(5000 * (attempt + 1));
+    }
+    throw new Error(`Gave up after retries: ${url}`);
+  };
+  const potmFeed = await get(POTM_FEED);
+  const potm = potmFeed.status === 200 ? parsePotmFeed(potmFeed.text) : [];
+  // Insights: the feed has dates for recent ones; the sitemap lists the rest, dated by their own pages.
+  const insightFeed = await get(INSIGHT_FEED, { ua });
+  const sitemap = await get(INSIGHT_SITEMAP, { ua });
+  const byLink = new Map();
+  for (const row of [...parseSitemap(sitemap.text || ''), ...parseInsightFeed(insightFeed.text || '')]) byLink.set(row.link, row);
+  const candidates = [...byLink.values()];
+  log(`  ${candidates.length} insights listed; Picture of the Month feed: ${potm.length} items`);
+
   const months = [];
   for (let d = new Date(Date.UTC(2026, 0, 1)); d.toISOString().slice(0, 7) < THIS_MONTH; d.setUTCMonth(d.getUTCMonth() + 1)) months.push(d.toISOString().slice(0, 7));
-  const fetchPage = async (url) => { await sleep(250); return get(url, { timeout: 20000, ua: 'Mozilla/5.0 (compatible; InnerHelmHope/1.0)' }); };
+  // Progress already shown anywhere is never shown again, whichever month showed it.
+  const usedLinks = new Set();
+  const usedTopics = [];
+  for (const month of months) {
+    const shown = (readJson(path.join(PUBLIC_DIR, `${month}.json`))?.items || []).find((item) => item.category === 'progress');
+    if (shown) usedLinks.add(shown.source.url);
+  }
   for (const month of months) {
     const file = path.join(PUBLIC_DIR, `${month}.json`);
     const raw = readJson(file);
     if (raw && !normalizeHopeCollection(raw, month)) { log(`  ${month}: file did not validate; not touched`); continue; }
-    const next = await pictureForMonth(month, raw, { potm, fetchPage, today: TODAY });
-    if (!next) continue;
-    if (!normalizeHopeCollection(next, month)?.items.some((item) => item.image)) throw new Error(`${month}: the picture failed the schema check`);
+    const shown = (raw?.items || []).find((item) => item.category === 'progress');
+    if (raw?.almanac >= ALMANAC_VERSION) {
+      if (shown) usedTopics.push(progressTopic(shown.headline));
+      continue;
+    }
+    let living;
+    try { living = await livingWorldForMonth(month, { getJson }); } catch (error) { log(`  ${month}: living world unavailable (${error.message}); left for the next run`); continue; }
+    const progress = await progressForMonth(month, { candidates, fetchPage: cachedPage, used: usedLinks, usedTopics });
+    const withSpace = !living ? await pictureForMonth(month, raw, { potm, fetchPage, today: TODAY }) : null;
+    const next = applyAlmanac(month, withSpace || raw, { living, progress, today: TODAY });
+    if (!next) { log(`  ${month}: nothing to add`); continue; }
+    const valid = normalizeHopeCollection(next, month);
+    if (!valid || valid.items.length !== next.items.length) throw new Error(`${month}: the almanac failed the schema check`);
     writeJson(file, next);
-    log(`  ${month}: added a picture (${next.items.find((item) => item.image).image.credit})`);
+    if (progress) { usedLinks.add(progress.source.url); usedTopics.push(progressTopic(progress.headline)); }
+    log(`  ${month}: ${living ? `living world: ${living.headline}` : 'no living-world picture'}; ${progress ? `progress: ${progress.headline}` : 'no progress'}`);
   }
 }
 
 const monthsOf = (items) => [...new Set(items.map((i) => (i.date || '').slice(0, 7)).filter((m) => /^\d{4}-\d{2}$/.test(m)))].sort();
 
 async function main() {
-  if (args.includes('--pictures-only')) { log('Adding pictures'); await addPictures(); log('Done'); return; }
+  if (args.includes('--almanac-only')) { log('Adding the almanac'); await addAlmanac(); log('Done'); return; }
   const itemsFlag = args.indexOf('--items');
   let items;
   let backfill = false;
@@ -222,7 +271,7 @@ async function main() {
   log(`Finalizing ended months: ${targets.join(', ') || 'none'}`);
   for (const month of targets) await finalizeMonth(month, pools[month]);
   if (!backfill) { log('Checking published stories for removed pages'); await checkWithdrawals(); }
-  if (!backfill) { log('Adding pictures'); await addPictures(); }
+  if (!backfill) { log('Adding the almanac'); await addAlmanac(); }
   log('Done');
 }
 

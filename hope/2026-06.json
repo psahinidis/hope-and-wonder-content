@@ -1,9 +1,53 @@
 {
   "schema": 1,
   "month": "2026-06",
-  "version": 2,
+  "version": 3,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-06-living",
+      "status": "published",
+      "category": "living",
+      "headline": "Baillon's crake",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-06-07",
+      "source": {
+        "name": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Baillon%27s_Crake_in_Baruipur_February_2024_by_Tisha_Mukherjee_03.jpg"
+      },
+      "licence": "CC BY-SA 4.0",
+      "credit": "Tisha Mukherjee, Wikimedia Commons",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Baillon%27s_Crake_in_Baruipur_February_2024_by_Tisha_Mukherjee_03.jpg/1280px-Baillon%27s_Crake_in_Baruipur_February_2024_by_Tisha_Mukherjee_03.jpg",
+        "credit": "Tisha Mukherjee, Wikimedia Commons",
+        "alt": "Zapornia pusilla (Baillon's crake, also known as the marsh crake) in water hyacinth, Baruipur , West Bengal, India.",
+        "title": "Baillon's crake"
+      },
+      "story": {
+        "text": "Baillon's crake, also known as the marsh crake, is a small waterbird of the family Rallidae.",
+        "source": {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baillon's_crake"
+        },
+        "licence": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-06-progress",
+      "status": "published",
+      "category": "progress",
+      "headline": "Maternal deaths have more than halved in the last forty years",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2025-10-29",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/data-insights/maternal-deaths-have-halved-in-the-last-35-years"
+      },
+      "licence": "CC BY",
+      "credit": "Our World in Data"
+    },
     {
       "id": "2026-06-picture",
       "status": "published",
@@ -108,7 +152,22 @@
       "itemId": "2026-06-picture",
       "change": "Added the month’s picture",
       "why": "Meanwhile shows one picture a month."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-06-living",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-06-progress",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
     }
   ],
-  "publishedBy": "auto"
+  "publishedBy": "auto",
+  "almanac": 1
 }

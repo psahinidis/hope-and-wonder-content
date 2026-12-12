@@ -1,9 +1,53 @@
 {
   "schema": 1,
   "month": "2026-10",
-  "version": 2,
+  "version": 3,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-10-living",
+      "status": "published",
+      "category": "living",
+      "headline": "Berberis aquifolium",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-10-06",
+      "source": {
+        "name": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Bessen_van_een_Mahonia_aquifolium._17-08-2025._(actm.)_01.jpg"
+      },
+      "licence": "CC BY-SA 4.0",
+      "credit": "Agnes Monkelbaan, Wikimedia Commons",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bessen_van_een_Mahonia_aquifolium._17-08-2025._%28actm.%29_01.jpg/1280px-Bessen_van_een_Mahonia_aquifolium._17-08-2025._%28actm.%29_01.jpg",
+        "credit": "Agnes Monkelbaan, Wikimedia Commons",
+        "alt": "Berries from a Mahonia aquifolium shrub. Focus stack of 19 photos.",
+        "title": "Berberis aquifolium"
+      },
+      "story": {
+        "text": "It is an evergreen shrub growing up to 3 metres (10 ft) tall and 1.5 m (5 ft) wide. It has pinnate leaves consisting of spiny leaflets, exhibiting dense clusters of yellow flowers in early spring, followed by dark bluish-black berries.",
+        "source": {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Berberis_aquifolium"
+        },
+        "licence": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-10-progress",
+      "status": "published",
+      "category": "progress",
+      "headline": "Child mortality has declined in all world regions",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-10-06",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/data-insights/child-mortality-has-declined-in-all-world-regions"
+      },
+      "licence": "CC BY",
+      "credit": "Our World in Data"
+    },
     {
       "id": "2026-10-picture",
       "status": "published",
@@ -108,7 +152,22 @@
       "itemId": "2026-10-picture",
       "change": "Added the month’s picture",
       "why": "Meanwhile shows one picture a month."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-10-living",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-10-progress",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
     }
   ],
-  "publishedBy": "auto"
+  "publishedBy": "auto",
+  "almanac": 1
 }

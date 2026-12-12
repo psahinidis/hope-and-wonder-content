@@ -1,9 +1,53 @@
 {
   "schema": 1,
   "month": "2026-09",
-  "version": 2,
+  "version": 3,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-09-living",
+      "status": "published",
+      "category": "living",
+      "headline": "Red Sea bannerfish",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-09-02",
+      "source": {
+        "name": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Pez_estandarte_del_mar_Rojo_(Heniochus_intermedius),_mar_Rojo,_Egipto,_2023-04-15,_DD_36.jpg"
+      },
+      "licence": "CC BY-SA 4.0",
+      "credit": "Diego Delso, Wikimedia Commons",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pez_estandarte_del_mar_Rojo_%28Heniochus_intermedius%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-15%2C_DD_36.jpg/1280px-Pez_estandarte_del_mar_Rojo_%28Heniochus_intermedius%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-15%2C_DD_36.jpg",
+        "credit": "Diego Delso, Wikimedia Commons",
+        "alt": "Red Sea bannerfish ( Heniochus intermedius ), Red Sea, Egypt. The Red Sea bannerfish attains as maximum total length of 18 centimetres (7.1 in) and is native to the western Indian Ocean where it is found in the Red Sea and the Gulf of Aden . It's associated with coral reefs where it is most frequent",
+        "title": "Red Sea bannerfish"
+      },
+      "story": {
+        "text": "It is found in the western Indian Ocean. It has been recorded as an introduced species off Florida and as a Lessepsian migrant in the eastern Mediterranean Sea off Turkey.",
+        "source": {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Red_Sea_bannerfish"
+        },
+        "licence": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-09-progress",
+      "status": "published",
+      "category": "progress",
+      "headline": "Fourteen countries in the world get almost all of their electricity from renewables",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2024-07-24",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/data-insights/fourteen-countries-in-the-world-get-almost-all-of-their-electricity-from-renewables"
+      },
+      "licence": "CC BY",
+      "credit": "Our World in Data"
+    },
     {
       "id": "2026-09-picture",
       "status": "published",
@@ -78,7 +122,22 @@
       "itemId": "2026-09-picture",
       "change": "Added the month’s picture",
       "why": "Meanwhile shows one picture a month."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-09-living",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-09-progress",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
     }
   ],
-  "publishedBy": "auto"
+  "publishedBy": "auto",
+  "almanac": 1
 }

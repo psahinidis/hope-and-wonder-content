@@ -1,9 +1,53 @@
 {
   "schema": 1,
   "month": "2026-05",
-  "version": 2,
+  "version": 3,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-05-living",
+      "status": "published",
+      "category": "living",
+      "headline": "Platypus",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-05-04",
+      "source": {
+        "name": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg"
+      },
+      "licence": "CC BY-SA 4.0",
+      "credit": "Charles J. Sharp, Wikimedia Commons",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg/1280px-Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg",
+        "credit": "Charles J. Sharp, Wikimedia Commons",
+        "alt": "Duck-billed platypus ( Ornithorhynchus anatinus ), Scottsdale, TAS, Australia",
+        "title": "Platypus"
+      },
+      "story": {
+        "text": "Together with the four species of echidna, it is one of the five extant species of monotremes, mammals that lay eggs instead of giving birth to live young.",
+        "source": {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Platypus"
+        },
+        "licence": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-05-progress",
+      "status": "published",
+      "category": "progress",
+      "headline": "China has reduced sulphur dioxide emissions by more than two-thirds in the last 15 years",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2025-01-03",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/data-insights/china-has-reduced-sulphur-dioxide-emissions-by-more-than-two-thirds-in-the-last-15-years"
+      },
+      "licence": "CC BY",
+      "credit": "Our World in Data"
+    },
     {
       "id": "2026-05-picture",
       "status": "published",
@@ -93,7 +137,22 @@
       "itemId": "2026-05-picture",
       "change": "Added the month’s picture",
       "why": "Meanwhile shows one picture a month."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-05-living",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-05-progress",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
     }
   ],
-  "publishedBy": "auto"
+  "publishedBy": "auto",
+  "almanac": 1
 }

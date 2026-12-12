@@ -1,9 +1,53 @@
 {
   "schema": 1,
   "month": "2026-03",
-  "version": 2,
+  "version": 3,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-03-living",
+      "status": "published",
+      "category": "living",
+      "headline": "Euphorbia griffithii",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-03-05",
+      "source": {
+        "name": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Euphorbia_griffithii_(wolfsmelk)_22-03-2025_(d.j.b.)_01.jpg"
+      },
+      "licence": "CC BY-SA 4.0",
+      "credit": "Dominicus Johannes Bergsma., Wikimedia Commons",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Euphorbia_griffithii_%28wolfsmelk%29_22-03-2025_%28d.j.b.%29_01.jpg/1280px-Euphorbia_griffithii_%28wolfsmelk%29_22-03-2025_%28d.j.b.%29_01.jpg",
+        "credit": "Dominicus Johannes Bergsma., Wikimedia Commons",
+        "alt": "Ground shoot of one Euphorbia griffithii Beautifully colored ground shoot emerges in a natural border. Focus stack of 15 photos.",
+        "title": "Euphorbia griffithii"
+      },
+      "story": {
+        "text": "Euphorbia griffithii, the Griffith's spurge, is a species of flowering plant in the spurge family, Euphorbiaceae.",
+        "source": {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Euphorbia_griffithii"
+        },
+        "licence": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-03-progress",
+      "status": "published",
+      "category": "progress",
+      "headline": "Lead exposure has fallen dramatically in the United States since the 1970s",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2024-09-25",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/data-insights/lead-exposure-has-fallen-dramatically-in-the-united-states-since-the-1970s"
+      },
+      "licence": "CC BY",
+      "credit": "Our World in Data"
+    },
     {
       "id": "2026-03-181c550a",
       "status": "published",
@@ -78,7 +122,22 @@
       "itemId": "2026-03-f6dd7903",
       "change": "Added the month’s picture",
       "why": "Meanwhile shows one picture a month."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-03-living",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-03-progress",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
     }
   ],
-  "publishedBy": "auto"
+  "publishedBy": "auto",
+  "almanac": 1
 }

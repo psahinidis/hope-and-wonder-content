@@ -1,9 +1,57 @@
 {
   "schema": 1,
   "month": "2026-08",
-  "version": 2,
+  "version": 3,
   "publishedAt": "2026-12-06",
   "items": [
+    {
+      "id": "2026-08-living",
+      "status": "published",
+      "category": "living",
+      "headline": "Red deer",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2026-08-03",
+      "source": {
+        "name": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_2.jpg"
+      },
+      "licence": "CC BY-SA 3.0",
+      "credit": "Lviatour, Wikimedia Commons",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Cervus_elaphus_Luc_Viatour_2.jpg/1280px-Cervus_elaphus_Luc_Viatour_2.jpg",
+        "credit": "Lviatour, Wikimedia Commons",
+        "alt": "Red deer Cervus elaphus , in Freyr forest, near Han-sur-Lesse , Belgium.",
+        "title": "Red deer"
+      },
+      "story": {
+        "text": "It is one of the largest deer species. A male red deer is called a stag or hart, and a female is called a hind. The red deer inhabits most of Europe, the Caucasus Mountains region, Anatolia, Iran, and parts of Western Asia.",
+        "source": {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Red_deer"
+        },
+        "licence": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-08-progress",
+      "status": "published",
+      "category": "progress",
+      "headline": "Solar panel prices have fallen by around 20% every time global capacity doubled",
+      "summary": null,
+      "preliminary": false,
+      "eventDate": "2024-06-13",
+      "source": {
+        "name": "Our World in Data",
+        "url": "https://ourworldindata.org/data-insights/solar-panel-prices-have-fallen-by-around-20-every-time-global-capacity-doubled"
+      },
+      "licence": "CC BY",
+      "credit": "Our World in Data",
+      "keyFigure": {
+        "value": "90%",
+        "text": "Solar photovoltaic costs have fallen by 90% in the last decade, onshore wind by 70%, and batteries by more than 90%."
+      }
+    },
     {
       "id": "2026-08-picture",
       "status": "published",
@@ -78,7 +126,22 @@
       "itemId": "2026-08-picture",
       "change": "Added the month’s picture",
       "why": "Meanwhile shows one picture a month."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-08-living",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-12",
+      "itemId": "2026-08-progress",
+      "change": "Added the month’s almanac",
+      "why": "Meanwhile shows a picture from the living world and one piece of progress."
     }
   ],
-  "publishedBy": "auto"
+  "publishedBy": "auto",
+  "almanac": 1
 }

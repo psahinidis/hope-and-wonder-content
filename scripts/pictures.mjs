@@ -13,6 +13,7 @@
  * Adding one is a revision: version + 1, with a note, so phones replace their saved copy.
  */
 import { get } from './feedParse.mjs';
+import { storyFrom } from './livingWorld.mjs';
 
 export const POTM_FEED = 'https://esawebb.org/images/potm/feed/';
 const CC_BY_IMAGE_HOSTS = ['esawebb.org', 'esahubble.org', 'noirlab.edu', 'eso.org'];
@@ -39,7 +40,11 @@ export function parseImagePage(html, pageUrl) {
   const credit = text((html.match(/<div class="credit">([\s\S]*?)<\/div>/i) || [])[1]);
   if (!title || !image || !credit || !siteOf(pageUrl) || !siteOf(image)) return null;
   if (/©|\(c\)|copyright|all rights reserved/i.test(credit)) return null;
-  return { title, image, credit, page: pageUrl };
+  // Its description's opening, in the source's words (CC BY like the image), when there is one.
+  const afterTitle = html.slice(Math.max(0, html.search(/<h1[^>]*>/i)));
+  const opening = [...afterTitle.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => text(m[1])).find((p) => p.length > 80 && !/credit/i.test(p));
+  const story = opening ? storyFrom(opening) : null;
+  return { title, image, credit, page: pageUrl, ...(story ? { story } : {}) };
 }
 
 /** ESA/Webb's Picture of the Month items, as { title, link, month }. */
@@ -93,11 +98,12 @@ export async function pictureForMonth(month, collection, { potm = [], fetchPage,
 
   const site = siteOf(picture.page);
   const image = { url: picture.image, credit: picture.credit, alt: picture.title, title: picture.title };
+  const story = picture.story ? { story: { text: picture.story, source: { name: SOURCE_NAME[site], url: picture.page }, licence: 'CC BY 4.0' } } : {};
   const base = collection || { schema: 1, month, version: 0, publishedAt: today, items: [], revisions: [] };
   let items;
   let itemId;
   if (attachTo) {
-    items = base.items.map((item) => (item.id === attachTo ? { ...item, image } : item));
+    items = base.items.map((item) => (item.id === attachTo ? { ...item, image, ...story } : item));
     itemId = attachTo;
   } else {
     itemId = `${month}-picture`;
@@ -113,6 +119,7 @@ export async function pictureForMonth(month, collection, { potm = [], fetchPage,
       licence: 'CC BY 4.0',
       credit: SOURCE_NAME[site],
       image,
+      ...story,
     }, ...base.items];
   }
   const version = (Number(base.version) || 0) + 1;
