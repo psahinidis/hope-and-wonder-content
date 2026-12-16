@@ -1,1 +1,90 @@
-[]
+[
+  {
+    "source": "nasa",
+    "sourceName": "NASA",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Hubble Reveals the Darker Side of Star Formation",
+    "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+    "date": "2026-12-15",
+    "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula."
+  },
+  {
+    "source": "nasa",
+    "sourceName": "NASA",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+    "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+    "date": "2026-12-09",
+    "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]"
+  },
+  {
+    "source": "nasa",
+    "sourceName": "NASA",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+    "link": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+    "date": "2026-12-09",
+    "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]"
+  },
+  {
+    "source": "nasa",
+    "sourceName": "NASA",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+    "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+    "date": "2026-12-07",
+    "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets."
+  },
+  {
+    "source": "nasa",
+    "sourceName": "NASA",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+    "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+    "date": "2026-12-07",
+    "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image."
+  },
+  {
+    "source": "nasa",
+    "sourceName": "NASA",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+    "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+    "date": "2026-12-07",
+    "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory."
+  },
+  {
+    "source": "nasa",
+    "sourceName": "NASA",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+    "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+    "date": "2026-12-07",
+    "summary": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours."
+  },
+  {
+    "source": "eso",
+    "sourceName": "ESO",
+    "tier": 1,
+    "mode": "summary",
+    "kind": "agency",
+    "title": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+    "link": "https://www.eso.org/public/news/eso2615/",
+    "date": "2026-12-10",
+    "summary": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what caus"
+  }
+]
